@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>قالب‌های سایت آماده فارسی | فروش محصول دیجیتال</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F4F4F2;
+      --surface: #FFFFFF;
+      --inverse: #0A0A0A;
+      --text: #0A0A0A;
+      --muted: #6B6B6B;
+      --stroke: #E2E2E0;
+      --accent: #0A0A0A;
+    }
+    [data-theme="dark"] {
+      --bg: #0A0A0A;
+      --surface: #1A1A1A;
+      --inverse: #F4F4F2;
+      --text: #F4F4F2;
+      --muted: #A0A0A0;
+      --stroke: #2A2A2A;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Vazirmatn', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; transition: background 0.2s, color 0.2s; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+    header { padding: 20px 0; border-bottom: 1px solid var(--stroke); display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-weight: 700; font-size: 1.4rem; }
+    nav a { margin-right: 24px; text-decoration: none; color: var(--text); font-weight: 500; }
+    .theme-toggle { background: var(--surface); border: 1px solid var(--stroke); padding: 8px 16px; border-radius: 6px; cursor: pointer; color: var(--text); }
+    .hero { padding: 80px 0; text-align: center; }
+    .hero h1 { font-size: 3rem; font-weight: 700; margin-bottom: 16px; line-height: 1.2; }
+    .hero p { font-size: 1.25rem; color: var(--muted); max-width: 600px; margin: 0 auto 32px; }
+    .btn { display: inline-block; background: var(--inverse); color: var(--bg); padding: 14px 32px; border-radius: 8px; text-decoration: none; font-weight: 600; transition: transform 0.15s; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-outline { background: transparent; border: 1px solid var(--stroke); color: var(--text); margin-right: 12px; }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; padding: 60px 0; }
+    .card { background: var(--surface); border: 1px solid var(--stroke); padding: 32px; border-radius: 12px; }
+    .card h3 { margin-bottom: 12px; font-size: 1.3rem; }
+    .pricing { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; padding: 40px 0; }
+    .price-card { background: var(--surface); border: 1px solid var(--stroke); padding: 28px; border-radius: 12px; text-align: center; }
+    .price-card.featured { border: 2px solid var(--inverse); }
+    .price { font-size: 2.5rem; font-weight: 700; margin: 16px 0; }
+    footer { border-top: 1px solid var(--stroke); padding: 40px 0; text-align: center; color: var(--muted); margin-top: 60px; }
+    @media (max-width: 768px) { .hero h1 { font-size: 2.2rem; } nav a { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">قالب‌یار</div>
+      <nav>
+        <a href="#features">ویژگی‌ها</a>
+        <a href="#pricing">قیمت‌ها</a>
+        <a href="#cta">خرید</a>
+      </nav>
+      <button class="theme-toggle" onclick="toggleTheme()">تغییر تم</button>
+    </header>
+
+    <section class="hero">
+      <h1>قالب‌های حرفه‌ای سایت فارسی</h1>
+      <p>بیش از ۵۰ قالب آماده RTL با طراحی مینیمال و پاسخگویا. مناسب کسب‌وکارهای ایرانی.</p>
+      <a href="#pricing" class="btn">مشاهده قالب‌ها</a>
+      <a href="#" class="btn btn-outline">پیش‌نمایش رایگان</a>
+    </section>
+
+    <section id="features" class="features">
+      <div class="card">
+        <h3>تماماً فارسی و RTL</h3>
+        <p>ساختار صحیح راست‌به‌چپ، فونت وزیر و اصلاحات فرهنگی ایرانی.</p>
+      </div>
+      <div class="card">
+        <h3>سبک و سریع</h3>
+        <p>بدون وابستگی سنگین. آماده استقرار روی GitHub Pages یا هر هاست دیگر.</p>
+      </div>
+      <div class="card">
+        <h3>پشتیبانی مادام‌العمر</h3>
+        <p>به‌روزرسانی قالب‌ها و پشتیبانی فنی برای خریداران.</p>
+      </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+      <div class="price-card">
+        <h3>پک پایه</h3>
+        <div class="price">۱۹۹ هزار</div>
+        <p>۱۰ قالب منتخب</p>
+        <a href="#" class="btn" style="margin-top:20px;">خرید</a>
+      </div>
+      <div class="price-card featured">
+        <h3>پک حرفه‌ای</h3>
+        <div class="price">۴۹۹ هزار</div>
+        <p>همه قالب‌ها + به‌روزرسانی</p>
+        <a href="#" class="btn" style="margin-top:20px;">خرید محبوب</a>
+      </div>
+      <div class="price-card">
+        <h3>پک آژانس</h3>
+        <div class="price">۱.۲ میلیون</div>
+        <p>لایسنس نامحدود + فایل منبع</p>
+        <a href="#" class="btn" style="margin-top:20px;">تماس</a>
+      </div>
+    </section>
+
+    <section id="cta" style="text-align:center; padding:60px 0;">
+      <h2 style="font-size:2rem; margin-bottom:16px;">آماده ساخت سایت حرفه‌ای هستید؟</h2>
+      <p style="color:var(--muted); margin-bottom:24px;">همین حالا شروع کنید. پشتیبانی ۲۴ ساعته.</p>
+      <a href="#" class="btn">شروع خرید</a>
+    </section>
+
+    <footer>
+      <p>قالب‌یار — محصول دیجیتال فارسی | ۱۴۰۵</p>
+    </footer>
+  </div>
+  <script>
+    function toggleTheme() {
+      const html = document.documentElement;
+      const current = html.getAttribute('data-theme') || 'light';
+      html.setAttribute('data-theme', current === 'light' ? 'dark' : 'light');
+      localStorage.setItem('theme', html.getAttribute('data-theme'));
+    }
+    const saved = localStorage.getItem('theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  </script>
+</body>
+</html>
